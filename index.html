@@ -160,6 +160,15 @@ footer .in{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 110px;d
 .dock .up{width:40px;height:40px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.12);cursor:pointer}
 .dock.hide{transform:translate(-50%,120px);opacity:0}
 
+.kick{align-self:flex-start;font-size:12.5px;color:#666;background:#fff;border:1px solid #e4e4e4;border-radius:999px;padding:3px 10px;margin-bottom:12px}
+.wide2{grid-column:1/-1;padding-bottom:22px}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center}
+.feat{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.feat li{background:#fff;border:1px solid #e6e6e6;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.45}
+.feat b{display:block;font-size:14.5px;margin-bottom:3px}.feat span{color:var(--mute)}
+.viz.v2{height:auto;margin-top:0}.viz.v2 .scr{border-bottom:1px solid #e2e2e2;border-radius:12px}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+@media(max-width:640px){.feat{grid-template-columns:1fr}}
 @media(max-width:900px){.hero,.about{grid-template-columns:1fr}.side,.ai{grid-template-columns:1fr 1fr}.top .seg{display:none}.stage{max-width:560px;margin:0 auto}}
 @media(max-width:640px){.grid,.side,.ai{grid-template-columns:1fr}.mini{transform:none!important}.job{grid-template-columns:1fr;gap:4px}
   .viz{height:190px}.top .dark span{display:none}.me span span{display:none}.dock .seg a.x{display:none}.dock .seg a{padding:7px 10px}
@@ -204,18 +213,33 @@ footer .in{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 110px;d
   <section class="sec" id="work">
     <div class="sh"><svg class="px" viewBox="0 0 10 10" aria-hidden="true"><path fill="#d9353f" d="M1 2h3v1H1zM6 2h3v1H6zM0 3h10v3H0zM1 6h8v1H1zM2 7h6v1H2zM3 8h4v1H3zM4 9h2v1H4z"/><path fill="#ff7b84" d="M1 3h2v2H1z"/></svg><h2>My <b>selected work</b></h2></div>
     <div class="grid">
-      <article class="card">
-        <div class="hd"><h3>Crew scheduling and flight operations apps at Delta</h3><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-        <p class="d">Full-stack features for crew scheduling, FLIFO, flight attendant performance and Day of Operations apps that run during live flights.</p>
-        <div class="m"><span><b>20+</b> crew apps as SME</span><span>Live in production</span></div>
-        <div class="viz"><div class="scr" style="width:78%;height:190px"><div class="t">Crew pairing · today <span class="chip info">Day of Ops</span></div>
-          <div class="rowi"><span>Pairing A · 3 legs</span><span class="chip ok">Legal</span></div>
-          <div class="rowi"><span>Pairing B · 2 legs</span><span class="chip amb">Rest check</span></div>
-          <div class="rowi"><span>Pairing C · 4 legs</span><span class="chip ok">Legal</span></div>
-          <div class="rowi"><span>Flight status feed</span><span class="chip ok">On time</span></div></div></div>
-        <span class="tag">Delta Air Lines · Airline operations</span>
+      <article class="card wide2">
+        <span class="kick">Delta Air Lines · Airline operations</span>
+        <div class="split"><div>
+        <div class="hd"><h3>Day of Operations systems that keep live flights on time</h3><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <p class="d">The software Delta's operations teams rely on while flights are at the gate and in the air. It reacts to live flight events, keeps crews and baggage on schedule, and flags problems before they become delays.</p>
+        <ul class="feat">
+          <li><b>Live flight events</b><span>Delays, gate changes and diversions update crew schedules and baggage handling in real time.</span></li>
+          <li><b>Flight attendant performance</b><span>A performance management system for Delta's flight attendants.</span></li>
+          <li><b>Crew manifests</b><span>Sends each flight's crew list and passport details to the destination country's airport ahead of arrival.</span></li>
+          <li><b>Crew readiness dashboard</b><span>Tower agents score each crew's readiness for their schedule, so issues are caught early and flights leave on time.</span></li>
+        </ul>
+        <div class="m"><span><b>20+</b> crew apps as SME</span><span>Used during live flights</span></div>
+        </div>
+        <div class="viz v2"><div class="scr" style="width:100%">
+          <div class="t">Crew readiness · next departures <span class="chip info">Tower view</span></div>
+          <div class="rowi"><span>Departure A · crew of 6</span><span style="display:flex;align-items:center;gap:8px"><span class="bar" style="width:70px"><i style="width:96%;background:#2f9e5b"></i></span><span class="chip ok">Ready</span></span></div>
+          <div class="rowi"><span>Departure B · crew of 4</span><span style="display:flex;align-items:center;gap:8px"><span class="bar" style="width:70px"><i style="width:72%;background:#e2a400"></i></span><span class="chip amb">Check</span></span></div>
+          <div class="rowi"><span>Departure C · crew of 9</span><span style="display:flex;align-items:center;gap:8px"><span class="bar" style="width:70px"><i style="width:90%;background:#2f9e5b"></i></span><span class="chip ok">Ready</span></span></div>
+          <div class="t" style="margin-top:14px">Live events</div>
+          <div class="rowi"><span>Gate change · crew and bags re-planned</span><span class="chip info">Updated</span></div>
+          <div class="rowi"><span>Delay · crew rest re-checked</span><span class="chip amb">Review</span></div>
+          <div class="rowi"><span>Crew list + passports to destination airport</span><span class="chip ok">Sent</span></div>
+        </div></div>
+        </div>
       </article>
       <article class="card">
+        <span class="kick">Delta Air Lines · Reliability</span>
         <div class="hd"><h3>Monitoring that rolls back a bad deploy on its own</h3><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         <p class="d">One monitoring system for every crew app, from Spring Batch jobs to UIs, with alerting, automatic rollback and a root cause analysis for each incident.</p>
         <div class="m"><span><b>4</b> stages per incident</span><span>PagerDuty + Dynatrace</span></div>
@@ -224,9 +248,9 @@ footer .in{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 110px;d
           <div class="rowi"><span>Page on-call engineer</span><span class="chip info">PagerDuty</span></div>
           <div class="rowi"><span>Auto rollback to last good build</span><span class="chip ok">Done</span></div>
           <div class="rowi"><span>Root cause analysis</span><span class="chip amb">Written</span></div></div></div>
-        <span class="tag">Delta Air Lines · Reliability</span>
       </article>
       <article class="card">
+        <span class="kick">MSG Global · Auto insurance</span>
         <div class="hd"><h3>Driver scores from vehicle GPS data</h3><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         <p class="d">An IoT analytics platform that turns GPS data into near-real-time driver behaviour scores, with a workbench where customers build their own score models.</p>
         <div class="m"><span>Near-real-time scoring</span><span>Customer-built models</span></div>
@@ -236,9 +260,9 @@ footer .in{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 110px;d
           <div class="rowi"><span>Speeding</span><span class="bar" style="width:50%"><i style="width:55%;background:#e2a400"></i></span></div></div>
           <div class="scr" style="width:44%;height:166px;border-radius:22px 22px 0 0"><div class="t">Score model</div>
           <div class="rowi"><span>Harsh braking</span><span class="chip info">30%</span></div><div class="rowi"><span>Speeding</span><span class="chip info">40%</span></div><div class="rowi"><span>Night driving</span><span class="chip info">30%</span></div></div></div>
-        <span class="tag">MSG Global · Auto insurance</span>
       </article>
       <article class="card">
+        <span class="kick">MSG Global · Health insurance</span>
         <div class="hd"><h3>Sign-up with video ID and two-factor login</h3><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         <p class="d">A progressive web app for customers, hospital admins and social service staff, with a three-step onboarding flow, video identification and two-factor sign-in.</p>
         <div class="m"><span><b>3</b> user groups</span><span><b>3</b>-step onboarding</span></div>
@@ -247,16 +271,15 @@ footer .in{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 110px;d
           <div class="rowi"><span>1 · Your details</span><span class="chip ok">Done</span></div><div class="rowi"><span>2 · Video ID</span><span class="chip ok">Done</span></div><div class="rowi"><span>3 · Two-factor</span><span class="chip amb">Next</span></div></div>
           <div class="scr" style="width:44%;height:166px;border-radius:22px 22px 0 0"><div class="t">Verify it's you</div><div style="display:flex;gap:5px;margin:10px 0">
           <span style="flex:1;height:30px;border:1px solid #ddd;border-radius:6px"></span><span style="flex:1;height:30px;border:1px solid #ddd;border-radius:6px"></span><span style="flex:1;height:30px;border:1px solid #ddd;border-radius:6px"></span><span style="flex:1;height:30px;border:1px solid #ddd;border-radius:6px"></span></div><div class="chip info">Code sent to phone</div></div></div>
-        <span class="tag">MSG Global · Health insurance</span>
       </article>
       <article class="card" style="grid-column:1/-1">
+        <span class="kick">Virtusa for JPMorgan Chase · Banking</span>
         <div class="hd"><h3>Moved a banking controls app from Angular 6 to 15</h3><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         <p class="d">An enterprise app for JPMorgan Chase, upgraded nine major versions with AG Grid and other dependencies, plus fixes for high-impact defects in Spring Boot microservices.</p>
         <div class="m"><span><b>9</b> major versions</span><span><b>0</b> functional regressions</span></div>
         <div class="viz" style="height:150px"><div class="scr" style="width:min(640px,92%);height:120px"><div class="t">Upgrade path <span class="chip ok">Tests passing</span></div>
           <div style="display:flex;align-items:center;gap:6px;margin-top:14px"><span class="chip warn">v6</span><span class="bar" style="flex:1"><i style="width:100%;background:linear-gradient(90deg,#d9353f,#e2a400,#2f9e5b)"></i></span><span class="chip ok">v15</span></div>
           <div style="display:flex;justify-content:space-between;color:#888;margin-top:8px;font-size:10.5px"><span>Dependencies</span><span>AG Grid</span><span>Test suite</span><span>Release</span></div></div></div>
-        <span class="tag">Virtusa for JPMorgan Chase · Banking</span>
       </article>
     </div>
     <p style="font-size:12.5px;color:var(--soft);margin-top:14px">Screens are simplified illustrations; the real products are internal.</p>
