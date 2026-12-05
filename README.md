@@ -4,29 +4,24 @@
 
 The personal portfolio of Shashidhar Patil, a senior full-stack engineer in Bangalore who builds crew scheduling and flight operations software at Delta Air Lines.
 
-The site tells my career as a single flight. As you scroll, a cel-shaded 3D jet flies through a dusk sky past a floating island for each company I've worked at. Each island shows that company's domain.
-
-| Years | Company | Domain | Island shows |
-|---|---|---|---|
-| 2018 – 2019 | Victorious IT Solutions | On-demand errands | A shop, a courier and a customer's home |
-| 2019 – 2023 | MSG Global Solutions | Health & auto insurance | A hospital, health cover and an insured car |
-| 2023 – 2024 | Virtusa (client: JPMorgan Chase) | Banking | A bank, transactions and controls |
-| 2024 – now | Delta Air Lines | Airline operations | Ops control, crew and flights |
+A clean, light product-style page on graph-paper framing: a "Hello" intro screen, a mixed-weight headline next to an interactive 3D voxel scene of me at my desk (monitoring dashboards, floating cubes and a little jet circling overhead), grey project cards with simplified UI illustrations, and a floating pill navigation dock.
 
 ## Sections
 
-- **Story:** a scroll-driven 3D intro, the career flight plan, and the crew-app monitoring flow (detect, alert, auto rollback, root cause)
-- **About:** photo, bio and quick facts
-- **Selected work:** crew operations platform, self-healing monitoring, driver scoring engine, health registration PWA, an Angular 6 → 15 upgrade, and **Triova**, my personal India-first travel super app (in progress)
-- **How I build with AI:** how I use AI day to day to understand code, scaffold, test, triage incidents, ship, and build side projects, plus my ground rules for using it safely
-- **Toolkit:** languages, frameworks, cloud, messaging and DevOps tools, plus certification and education
-- **Contact:** email, LinkedIn and GitHub
+- **Hero:** "I build. I monitor. I fix. I automate." with the voxel desk scene
+- **Selected work:** crew scheduling and flight operations apps at Delta, self-rolling-back monitoring, driver scoring from vehicle GPS data (auto insurance), sign-up with video ID and two-factor login (health insurance), and an Angular 6 → 15 banking upgrade for JPMorgan Chase
+- **Side projects:** Triova (India-first travel super app, in progress), an AI ticket-triage agent prototype, and this portfolio
+- **How I build with AI:** how I use AI day to day, plus my ground rules for using it safely
+- **About:** photo, bio and a "Where I've worked" timeline with each company's domain
+- **Toolkit:** languages, frameworks (including React.js), cloud, messaging and DevOps tools, plus certification and education
+- **FAQ:** "Good to know before you reach out"
+- **Contact:** copy-email button, LinkedIn and GitHub
 
 ## Built with
 
 - A single self-contained `index.html` with HTML, CSS and JavaScript, and no build step
-- [three.js](https://threejs.org/) 0.160 for the 3D scene, loaded from jsDelivr, with toon materials and ink outlines
-- The [Instrument Sans](https://fonts.google.com/specimen/Instrument+Sans) font from Google Fonts
+- [three.js](https://threejs.org/) 0.160 for the voxel scene, loaded from jsDelivr, with soft shadows and an orthographic camera
+- The [Inter](https://fonts.google.com/specimen/Inter) font from Google Fonts
 - Hosted on GitHub Pages
 
 It works on phones, follows the reduced-motion setting, and still shows all its content if WebGL isn't available.
